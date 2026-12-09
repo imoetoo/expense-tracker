@@ -1,0 +1,14 @@
+# Local Claude Code settings. settings.json holds an API token.
+settings.json
+.claude/settings.local.json
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+
+# Review pages and screenshots made with Lavish
+.lavish/
